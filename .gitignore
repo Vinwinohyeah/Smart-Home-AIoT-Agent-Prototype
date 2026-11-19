@@ -1,0 +1,54 @@
+# Local environments and Python caches
+.venv*/
+venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local runtime: homes, conversations, images, voices, embeddings and logs
+runtime/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Downloaded model weights and caches
+.cache/
+models/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Personal photo/video/voice fixtures and generated applications
+测试照片和视频/
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.pcm
+*.app/
+
+# Editor and OS files
+.DS_Store
+.AppleDouble
+.idea/
+.vscode/
+*.swp

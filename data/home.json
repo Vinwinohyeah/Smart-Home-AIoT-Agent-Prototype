@@ -1,0 +1,40 @@
+{
+  "id": "sydney-public-01",
+  "name": "Sydney 合成住宅示例（Synthetic Demo）",
+  "location": "Sydney, NSW, Australia — city-level synthetic demo; not a real residence",
+  "latitude": -33.87,
+  "longitude": 151.21,
+  "timezone": "Australia/Sydney",
+  "balcony": {
+    "orientation": "北（合成假设）",
+    "facing_degrees": 0,
+    "width_m": 4.0,
+    "depth_m": 2.0,
+    "shade_factor": 0.7,
+    "ventilation_factor": 0.7,
+    "rain_exposed": true
+  },
+  "facts": [
+    "这是用于作品集演示的合成住宅，不对应任何个人住宅。",
+    "经纬度仅表示悉尼城市级近似位置，不表示真实门牌或单元。",
+    "默认住宅内部 ID 仅用于兼容原型代码，不是住宅身份信息。"
+  ],
+  "assumptions": [
+    "阳台朝北、尺寸4m×2m均为合成演示假设。",
+    "遮挡和通风系数为实验参数，未由传感器或现场测量获得。",
+    "没有真实户型、个人照片或住宅来源网址。",
+    "作息时间仅是虚构的演示输入。",
+    "干燥规则未实测校准，不能保证实际衣物干透。",
+    "实时天气基于城市级近似位置；合成天气模式仅用于流程验证。"
+  ],
+  "sources": [],
+  "preferences": {
+    "weekend_start": "09:00",
+    "weekend_end": "18:00",
+    "weekday_start": "17:00",
+    "weekday_end": "20:00",
+    "sleep_start": "23:00",
+    "sleep_end": "07:00",
+    "note": "Synthetic demo schedule only; replace locally with your own preferences."
+  }
+}

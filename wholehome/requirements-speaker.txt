@@ -1,0 +1,7 @@
+# Isolated .venv-speaker; do not replace the application's environment.
+torch==2.7.1
+torchaudio==2.7.1
+speechbrain==1.0.3
+huggingface_hub==0.36.0
+numpy>=2.1,<3
+soundfile>=0.12,<1
